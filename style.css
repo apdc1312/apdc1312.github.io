@@ -184,6 +184,7 @@ h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
   padding: .6rem 0;
   border-bottom: 1px dashed var(--line);
 }
+.timeline li:last-child { border-bottom: none; }
 .when { color: var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; }
 
 .site-footer {
